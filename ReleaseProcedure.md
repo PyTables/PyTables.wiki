@@ -1,0 +1,45 @@
+```rst
+Instructions to publish PyTables 2.x versions (after Pro liberation)
+=====================================================================
+
+- Make sure that ``ANNOUNCE.txt.in`` and ``RELEASE-NOTES.txt``
+  do contain notes about the most important changes.
+
+- Generate a tarball with the version to release:
+  + $ git clone git@github.com:PyTables/PyTables.git
+  + $ git checkout the_branch_to_release
+  + $ make
+  + $ python setup.py sdist
+  + $ export VERSION="x.y.z"    # x.y.z is the version to release
+  + $ mv dist/tables-$VERSION.tar.gz ..
+  + $ cd ..
+  + $ tar xvfz tables-$VERSION.tar.gz
+  + $ tar cvfz pytablesmanual-$VERSION-html.tar.gz tables-$VERSION/doc/html/
+  + $ cp tables-$VERSION/doc/usersguide.pdf pytablesmanual-$VERSION.pdf
+
+- Generate binaries for Win
+  + Generate binary packages for Python 2.6 and 2.7 (using MSVC 2008) with
+    distutils and NSIS
+  + *Test* packages in Win
+  + Put the resulting .exe to the same directory than the main and
+    document tarballs.
+
+- Upload the next packages to the download area
+
+- Update the HTML manual on-line
+
+- Update the 'release notes' in github
+
+- Announcing
+  + Announce in pytables.org and github main pages
+  + Register the new package in PyPI
+  + Send announcement to pytables-announce with CC to pytables-users
+  + Wait 24 hours to give the user a change to test the new package
+  + If everything goes well, execute the post-release actions
+  + Do a general announcement to:
+     - hdf-forum@hdfgroup.org
+     - numpy-discussion@scipy.org
+     - python-announce@python.org
+
+    (remember to put a ANN: prefix in the mail's subject).
+```
