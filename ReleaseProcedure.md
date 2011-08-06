@@ -46,6 +46,8 @@ Instructions to publish PyTables 2.x versions
 
 - Update the HTML manual on-line
 
+- Tag the release on github
+
 - Update the 'release notes' in github
 
 - Announcing
@@ -60,6 +62,7 @@ Instructions to publish PyTables 2.x versions
      - python-announce@python.org
 
     (remember to put a ANN: prefix in the mail's subject).
+
 
 .. _python2: http://www.python.org
 .. _HDF5: http://hdfgroup.org/HDF5/doc/H5.intro.html
