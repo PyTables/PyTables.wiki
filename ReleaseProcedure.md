@@ -1,6 +1,24 @@
 ```rst
-Instructions to publish PyTables 2.x versions (after Pro liberation)
-=====================================================================
+Instructions to publish PyTables 2.x versions
+=============================================
+
+- Test the code on all the target platforms::
+
+    $ env PYTHONPATH=.:$PYTHONPATH python -c "import tables; tables.test('heavy')"
+
+  or::
+
+    $ env PYTHONPATH=.:$PYTHONPATH python tables/tests/test_all.py --heavy
+
+  Note that with the complete test suite may take more than 2 hours to complete in 
+  modern machines. For quick testing, you may want to run the light tests (i.e. 
+  remove the 'heavy' parameter above).
+
+  .. check
+  Usually it is sufficient to test just for latest releases of requires SW (pyhton2_, 
+  HDF5_, cython_, numpy_, numexpr_, zlib_, bzip2_, lzo_, blosc_).  
+  In case of backward incompatibilities, users usually complain during the "release 
+  candidate" stage.
 
 - Make sure that ``ANNOUNCE.txt.in`` and ``RELEASE-NOTES.txt``
   do contain notes about the most important changes.
@@ -42,4 +60,15 @@ Instructions to publish PyTables 2.x versions (after Pro liberation)
      - python-announce@python.org
 
     (remember to put a ANN: prefix in the mail's subject).
+
+.. _python2: http://www.python.org
+.. _HDF5: http://hdfgroup.org/HDF5/doc/H5.intro.html
+.. _cython: http://cython.org
+.. _numpy: http://www.numpy.org
+.. _numexpr: http://code.google.com/p/numexpr
+.. _zlib: http://www.gzip.org/zlib
+.. _bzip2: http://www.bzip.org
+.. _lzo: http://www.oberhumer.com/opensource/lzo
+.. _blosc: http://blosc.pytables.org
+
 ```
