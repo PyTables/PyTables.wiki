@@ -10,7 +10,9 @@ avalentino      Mac OS X Snow Leopard
 
 =================  ===================  ===================  ===================  ===================
 Test executed by:  avalentino           -                    -                    -
-Commit sha:                             -                    -                    -
+Commit sha:        b897eed75c4caf60     -                    -                    -
+Heavy:             YES                  -                    -                    -
+VERBOSE:           NO                   -                    -                    -
 PyTables version:  2.3b1.dev            -                    -                    -
 HDF5 version:      1.8.4-patch1         -                    -                    -
 NumPy version:     1.6.1                -                    -                    -
@@ -24,7 +26,8 @@ Python version:    2.7.1+               -                    -                  
 Platform:          linux2-x86_64        Mac OS X             Win 32 bit           Win 64 bit
 Byte-ordering:     little               -                    -                    -
 Detected cores:    2                    -                    -                    -
-Elapsed time:                           -                    -                    -
+Tests passed:      49865/49865          -                    -                    -
+Elapsed time:      14064.944s           -                    -                    -
 =================  ===================  ===================  ===================  ===================
 
 ```
