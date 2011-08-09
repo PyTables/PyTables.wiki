@@ -4,7 +4,7 @@
 User            OS
 =============== =======================================
 avalentino      Ubuntu 11.04 amd64 (kernel 2.6.38)
-avalentino      Mac OS X Snow Leopard (10.6.0)
+avalentino      Mac OS X Snow Leopard (10.6.8)
 =============== =======================================
 
 
