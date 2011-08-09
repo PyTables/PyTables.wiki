@@ -10,3 +10,4 @@ User oriented documentation can be found at http://www.pytables.org
 * [[Development]]
 * [[ReleaseProcedure]]
 * [[DevPolicy]]
+* [[Testing]]
