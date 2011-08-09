@@ -1,6 +1,15 @@
 TBW
 
-## Coding style
+## Python coding style
+
+TBW
+
+TODO:
+
+* exception for `_v_XXX` attributes/methods
+* see also http://pypi.python.org/pypi/pep8, http://pypi.python.org/pypi/pyflakes, etc
+
+## reStructuresText coding style
 
 TBW
 
