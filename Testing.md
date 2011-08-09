@@ -24,7 +24,7 @@ Blosc version:     1.1.2                1.1.2                -                  
 Cython version:    0.15                 0.14.1               -                    -
 Python version:    2.7.1+               2.6.1                -                    -
 Platform:          linux2-x86_64        darwin-i386          Win 32 bit           Win 64 bit
-Byte-ordering:     little               little                    -                    -
+Byte-ordering:     little               little               -                    -
 Detected cores:    2                    2                    -                    -
 Tests passed:      49865/49865          4723/4723            -                    -
 Elapsed time:      14064.944s           277.695s             -                    -
