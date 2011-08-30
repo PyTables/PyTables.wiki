@@ -1,3 +1,5 @@
+* [Continuous Integration](http://hudson.openmicroscopy.org.uk/job/PyTables/)
+
 ```rst
 
 =============== =======================================
