@@ -5,3 +5,9 @@
 * [Users Mailing List](http://lists.sourceforge.net/lists/listinfo/pytables-users)
 * [Developers Mailing List](https://groups.google.com/group/pytables-dev)
 * [Continuous Integration](http://hudson.openmicroscopy.org.uk/job/PyTables/)
+
+## Other pointers
+
+* [Project Page on Read the Docs](http://readthedocs.org/projects/pytables) (latest version of PyTables documentation in HTML, PDF and Epub formats)
+* [Project Page on SourceForge.net](http://sourceforge.net/projects/pytables) (needs update)
+* [Project page on Launchpad](https://launchpad.net/pytables) (going to be closed)
