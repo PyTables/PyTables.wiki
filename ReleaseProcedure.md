@@ -22,7 +22,8 @@ Instructions to publish PyTables 2.x versions
 - Make sure that ``ANNOUNCE.txt.in`` and ``RELEASE-NOTES.txt``
   do contain notes about the most important changes.
 
-- Generate a tarball with the version to release, the MD5 checksum file, PDF doc and HTML doc tarball:
+- Generate a tarball with the version to release, the MD5 checksum file,
+  PDF doc and HTML doc tarball:
   + $ git clone git@github.com:PyTables/PyTables.git
   + $ git checkout the_branch_to_release
   + $ make dist
