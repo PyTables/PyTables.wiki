@@ -14,7 +14,6 @@ Instructions to publish PyTables 2.x versions
   modern machines. For quick testing, you may want to run the light tests (i.e. 
   remove the 'heavy' parameter above).
 
-  .. check
   Usually it is sufficient to test just for latest releases of requires SW (pyhton2_, 
   HDF5_, cython_, numpy_, numexpr_, zlib_, bzip2_, lzo_, blosc_).  
   In case of backward incompatibilities, users usually complain during the "release 
@@ -23,17 +22,10 @@ Instructions to publish PyTables 2.x versions
 - Make sure that ``ANNOUNCE.txt.in`` and ``RELEASE-NOTES.txt``
   do contain notes about the most important changes.
 
-- Generate a tarball with the version to release:
+- Generate a tarball with the version to release, the MD5 checksum file, PDF doc and HTML doc tarball:
   + $ git clone git@github.com:PyTables/PyTables.git
   + $ git checkout the_branch_to_release
-  + $ make
-  + $ python setup.py sdist
-  + $ export VERSION="x.y.z"    # x.y.z is the version to release
-  + $ mv dist/tables-$VERSION.tar.gz ..
-  + $ cd ..
-  + $ tar xvfz tables-$VERSION.tar.gz
-  + $ tar cvfz pytablesmanual-$VERSION-html.tar.gz tables-$VERSION/doc/html/
-  + $ cp tables-$VERSION/doc/usersguide.pdf pytablesmanual-$VERSION.pdf
+  + $ make dist
 
 - Generate binaries for Win
   + Generate binary packages for Python 2.6 and 2.7 (using MSVC 2008) with
@@ -48,7 +40,10 @@ Instructions to publish PyTables 2.x versions
 
 - Tag the release on github
 
-- Update the 'release notes' in github
+- Post release commit on github: 
+  + update the 'release notes', 
+  + the announce file template
+  + update the `VERSION` file (--> VERSION+1.dev)
 
 - Announcing
   + Announce in pytables.org and github main pages
