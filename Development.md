@@ -6,4 +6,6 @@ Documentation is being built and published at http://readthedocs.org/docs/pytabl
 
 The official documentation is available at http://pytables.org, but development related materials like IRC chat logs will soon be linked from http://pytables.github.com
 
-Remember that the PyTables [Git repository](https://github.com/PyTables/PyTables) is publicly available for up-to-the-minute source. The old trac site is still available at: http://www.pytables.org/trac-bck
+Remember that the PyTables [Git repository](https://github.com/PyTables/PyTables) is publicly available for up-to-the-minute source.
+
+The old trac site is still available at: http://www.pytables.org/trac-bck
