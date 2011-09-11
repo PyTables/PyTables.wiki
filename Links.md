@@ -3,9 +3,12 @@
 * [Online HTML Documentation](http://pytables.github.com)
 * [Download area](http://sourceforge.net/projects/pytables/files/pytables)
 * [Git Repository browser](https://github.com/PyTables/PyTables)
-* [Users Mailing List](http://lists.sourceforge.net/lists/listinfo/pytables-users)
-* [Developers Mailing List](https://groups.google.com/group/pytables-dev)
 * [Continuous Integration](http://hudson.openmicroscopy.org.uk/job/PyTables/)
+
+## Mailing lists
+* [Users Mailing List](http://lists.sourceforge.net/lists/listinfo/pytables-users)
+* [Announce Mailing List](http://lists.sourceforge.net/lists/listinfo/pytables-announce)
+* [Developers Mailing List](https://groups.google.com/group/pytables-dev)
 
 ## Other pointers
 
