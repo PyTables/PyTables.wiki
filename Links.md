@@ -13,4 +13,5 @@
 * [Project page on PyPi](http://pypi.python.org/pypi/tables)
 * [Project Page on SourceForge.net](http://sourceforge.net/projects/pytables) (needs update)
 * [Project page on Launchpad](https://launchpad.net/pytables) (going to be closed)
+* [Old trac site](http://www.pytables.org/trac-bck)
 
