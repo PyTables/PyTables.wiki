@@ -39,7 +39,7 @@ Instructions to publish PyTables 2.x versions
 
     Binary packages for windows are regularly produced by and made available
     bay third party packagers like Christoph Gohlke (http://www.lfd.uci.edu/~gohlke/pythonlibs)
-    and also by distributions like `Python(x,y)`_, `ActiveState`_ or `Enthough`_.
+    and also by distributions like `Python(x,y)`_, ActiveState_ or Enthough_.
 
 - Upload the next packages to the download area
 
@@ -76,7 +76,7 @@ Instructions to publish PyTables 2.x versions
 .. _lzo: http://www.oberhumer.com/opensource/lzo
 .. _blosc: http://blosc.pytables.org
 .. _`Python(x,y)`: http://code.google.com/p/pythonxy
-.. _`ActiveState`: http://www.activestate.com/activepython
-.. _`Enthough': http://www.enthought.com/products/epd.php
+.. _ActiveState: http://www.activestate.com/activepython
+.. _Enthough: http://www.enthought.com/products/epd.php
 
 ```
