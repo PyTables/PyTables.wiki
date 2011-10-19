@@ -38,7 +38,7 @@ Instructions to publish PyTables 2.x versions
   .. note:: this step is now *optional* 
 
     Binary packages for windows are regularly produced by and made available
-    bay third party packagers like Christoph Gohlke (http://www.lfd.uci.edu/~gohlke/pythonlibs)
+    by third party packagers like Christoph Gohlke (http://www.lfd.uci.edu/~gohlke/pythonlibs)
     and also by distributions like `Python(x,y)`_, ActiveState_ or Enthough_.
 
 - Upload the next packages to the download area
