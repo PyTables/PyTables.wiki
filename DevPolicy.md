@@ -16,7 +16,7 @@ TBW
 
 ## Git repository
 
-TBW
+The work-flow and branching/merging model described in [git-flow](http://nvie.com/posts/a-successful-git-branching-model) should be used when acting on the PyTables main repository.
 
 See also [Omero policy](https://trac.openmicroscopy.org.uk/ome/wiki/WorkingWithOmero/UsingGit#Branches)
 
