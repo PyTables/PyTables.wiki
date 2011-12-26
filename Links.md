@@ -3,7 +3,9 @@
 * [Online HTML Documentation](http://pytables.github.com)
 * [Download area](http://sourceforge.net/projects/pytables/files/pytables)
 * [Git Repository browser](https://github.com/PyTables/PyTables)
-* [Continuous Integration](http://hudson.openmicroscopy.org.uk/job/PyTables/)
+* Continuous integration
+  - [master branch](http://hudson.openmicroscopy.org.uk/job/PyTables/) on http://www.openmicroscopy.org.uk
+  - [develop branch](https://jenkins.shiningpanda.com/pytables/) on [Shining Panda](https://www.shiningpanda.com)
 
 ## Mailing lists
 * [Users Mailing List](http://lists.sourceforge.net/lists/listinfo/pytables-users)
