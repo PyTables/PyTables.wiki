@@ -1,4 +1,4 @@
-## Setup of teh MSC compiler (64bit)
+## Setup of the MSC compiler (64bit)
 
 **WARNING**: this section could be outdated
 
@@ -28,8 +28,8 @@ Info kindly provided by Francesc:
    "C:\Program Files (x86)\Microsoft Visual Studio 9.0\VC\bin" and called 
    "Visual Studio x64 Win64" 
 
-8. Points 6 and 7 can be replaced by the execution of the followinh .bat file 
-   at prompt. The first line not necessary if you've already made the point 6::
+8. Points 6 and 7 can be replaced by the execution of the following .bat file 
+   at prompt. The first line is not necessary if you've already made the point 6::
 
     rem Next line is needed just once
     call "C:\Program Files\Microsoft SDKs\Windows\v7.0\Setup\WindowsSdkVer.exe" -version: v7.0
