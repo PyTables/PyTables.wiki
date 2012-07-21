@@ -9,7 +9,7 @@ Here it is a tentative to do list for PyTables 3:
   - numarray and nra (see gh-107)
   - netcdf3 (see gh-68)
   - MAX_THREADS (see gh-147)
-  - remove __version__ form modules (see gh-112)
+  - remove `__version__` form modules (see gh-112)
 
   This breaks the API.
 
