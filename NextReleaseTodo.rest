@@ -1,0 +1,23 @@
+The next major release of PyTables will be PyTables 3.0 and it will probably include full support to Python 3.
+
+Here it is a tentative to do list for PyTables 3:
+
+* remove all deprecated code:
+
+  - is_pro
+  - Numeric (see gh-108)
+  - numarray and nra (see gh-107)
+  - netcdf3 (see gh-68)
+  - MAX_THREADS (see gh-147)
+  - remove __version__ form modules (see gh-112)
+
+  This breaks the API.
+
+* bump the format version (some of are no more supported)
+* update ptrepack to hendle issues related to the new format version
+* handle str/unicode issues
+* full support to unicode HDF5 object names
+* ensure that all the required SW work (enough) on python3
+* (optional) open a new branch in the repo
+* start working an a good setup for 2to3 (needs some investigation)
+* ...
