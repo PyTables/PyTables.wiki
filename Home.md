@@ -8,7 +8,9 @@ User oriented documentation can be found at http://www.pytables.org
 ## Pages for developers
 
 * [[Development]]
+* [[DevEnvSetupWin64]]
 * [[ReleaseProcedure]]
 * [[DevPolicy]]
 * [[Testing]]
 * [[Links]]
+* [[NextReleaseTodo]]
