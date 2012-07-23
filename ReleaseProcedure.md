@@ -61,7 +61,7 @@ Instructions to publish PyTables 2.x versions
   + Do a general announcement to:
      - hdf-forum@hdfgroup.org
      - numpy-discussion@scipy.org
-     - python-announce@python.org
+     - python-announce-list@python.org
 
     (remember to put a ANN: prefix in the mail's subject).
 
