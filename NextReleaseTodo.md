@@ -4,12 +4,12 @@ Here it is a tentative to do list for PyTables 3:
 
 * remove all deprecated code:
 
-  - is_pro
-  - Numeric (see [gh-108](https://github.com/PyTables/PyTables/issues/108))
-  - numarray and nra (see [gh-107](https://github.com/PyTables/PyTables/issues/107))
-  - netcdf3 (see [gh-68](https://github.com/PyTables/PyTables/issues/68))
-  - MAX_THREADS (see [gh-147](https://github.com/PyTables/PyTables/issues/147))
-  - remove `__version__` form modules (see [gh-112](https://github.com/PyTables/PyTables/issues/112))
+  - is_pro - **DONE**
+  - Numeric (see [gh-108](https://github.com/PyTables/PyTables/issues/108)) - **DONE**
+  - numarray and nra (see [gh-107](https://github.com/PyTables/PyTables/issues/107)) - **DONE**
+  - netcdf3 (see [gh-68](https://github.com/PyTables/PyTables/issues/68)) - **DONE**
+  - MAX_THREADS (see [gh-147](https://github.com/PyTables/PyTables/issues/147)) - **DONE**
+  - remove `__version__` form modules (see [gh-112](https://github.com/PyTables/PyTables/issues/112)) - **DONE**
 
   This breaks the API.
 
