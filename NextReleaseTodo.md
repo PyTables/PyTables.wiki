@@ -5,17 +5,17 @@ Here it is a tentative to do list for PyTables 3:
 * remove all deprecated code:
 
   - is_pro
-  - Numeric (see gh-108)
-  - numarray and nra (see gh-107)
-  - netcdf3 (see gh-68)
-  - MAX_THREADS (see gh-147)
-  - remove `__version__` form modules (see gh-112)
+  - Numeric (see [gh-108](https://github.com/PyTables/PyTables/issues/108))
+  - numarray and nra (see [gh-107](https://github.com/PyTables/PyTables/issues/107))
+  - netcdf3 (see [gh-68](https://github.com/PyTables/PyTables/issues/68))
+  - MAX_THREADS (see [gh-147](https://github.com/PyTables/PyTables/issues/147))
+  - remove `__version__` form modules (see [gh-112](https://github.com/PyTables/PyTables/issues/112))
 
   This breaks the API.
 
 * bump the format version (some of are no more supported)
 * update ptrepack to handle issues related to the new format version
-* handle str/unicode issues (see also gh-42, gh-64, gh-128, gh-151)
+* handle str/unicode issues (see also [gh-42](https://github.com/PyTables/PyTables/issues/42), [gh-64](https://github.com/PyTables/PyTables/issues/64), [gh-128](https://github.com/PyTables/PyTables/issues/128), [gh-151](https://github.com/PyTables/PyTables/issues/151))
 * full support to unicode HDF5 object names
 * ensure that all the required SW work (enough) on python3
 * (optional) open a new branch in the repo
