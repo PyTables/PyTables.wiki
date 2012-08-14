@@ -43,7 +43,7 @@ Instructions to publish PyTables 2.x versions
 
 - Upload the next packages to the download area
 
-- Update the HTML manual on-line (github.com and readthedocs.org)
+- Update the HTML manual on-line
 
 - Tag the release on github
 
