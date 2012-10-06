@@ -8,7 +8,7 @@ User oriented documentation can be found at http://pytables.github.com
 ## Pages for developers
 
 * [[Development]]
-* [How to set up a development environment](DevEnvSetup)
+* [[DevEnvSetup]]
 * [[ReleaseProcedure]]
 * [[DevPolicy]]
 * [[Testing]]
