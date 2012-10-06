@@ -11,13 +11,13 @@ Here it is a tentative to do list for PyTables 3:
   - MAX_THREADS (see [gh-147](https://github.com/PyTables/PyTables/issues/147)) - **DONE**
   - remove `__version__` form modules (see [gh-112](https://github.com/PyTables/PyTables/issues/112)) - **DONE**
 
-  This breaks the API.
+  **NOTE**: the above changes break the API.
 
 * bump the format version (some of are no more supported)
 * update ptrepack to handle issues related to the new format version
-* handle str/unicode issues (see also [gh-42](https://github.com/PyTables/PyTables/issues/42), [gh-64](https://github.com/PyTables/PyTables/issues/64), [gh-128](https://github.com/PyTables/PyTables/issues/128), [gh-151](https://github.com/PyTables/PyTables/issues/151))
+* handle str/unicode issues (see also [gh-42](https://github.com/PyTables/PyTables/issues/42), [gh-64](https://github.com/PyTables/PyTables/issues/64), [gh-128](https://github.com/PyTables/PyTables/issues/128), [gh-151](https://github.com/PyTables/PyTables/issues/151)) -- **IN PROGRESS**
 * full support to unicode HDF5 object names
 * ensure that all the required SW work (enough) on python3
 * (optional) open a new branch in the repo
-* start working an a good setup for 2to3 (needs some investigation)
+* start working an a good setup for 2to3 -- **DONE**
 * ...
