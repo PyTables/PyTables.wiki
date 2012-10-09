@@ -45,7 +45,7 @@
 
    ```
    $ cd build/lib.linux-x86_64-3.2
-   $ python3 tables/tests/test_all.py
+   $ env PYTHONPATH=. python3 tables/tests/test_all.py
    ...
    Ran 5081 tests in 43.592s
 
