@@ -12,6 +12,12 @@
 2. install [Cython](http://www.cython.org) for Python 3
 3. currently (oct. 2012) numexpr still doesn't support Python 3.
    A development version that mostly works on Python 3 can be downloaded form [here](http://code.google.com/r/avalentinoit-numexpr/source/checkout)
+   E.g. if you use [pip](http://pypi.python.org/pypi/pip):
+
+   ```
+   pip install-e hg+https://code.google.com/r/avalentinoit-numexpr#rgg=numexpr
+   ```
+
 4. download the [py3k branch](https://github.com/avalentino/PyTables/tree/py3k) of PyTables:
 
    ```
