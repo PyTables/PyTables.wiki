@@ -60,7 +60,7 @@
    ```
    **NOTE**: in this example we are assuming to work on a X86_64 GNU/Linux platform with Python 3.2.
 
-   **NOTE**: currently (oct. 2012) only 1964 of 5081 tests pass :(. 
+   **NOTE**: currently (oct. 2012) still 1691 of 5081 tests fail :(. 
 
 ## Setup of the MSC compiler (64bit)
 
