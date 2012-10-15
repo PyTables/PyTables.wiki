@@ -16,7 +16,7 @@
    E.g. if you use [pip](http://pypi.python.org/pypi/pip):
 
    ```
-   pip install-e hg+https://code.google.com/r/avalentinoit-numexpr#rgg=numexpr
+   pip install-e hg+https://code.google.com/r/avalentinoit-numexpr#egg=numexpr
    ```
 
 4. download the [py3k branch](https://github.com/avalentino/PyTables/tree/py3k) of PyTables:
