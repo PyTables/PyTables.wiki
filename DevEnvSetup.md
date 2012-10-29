@@ -16,7 +16,7 @@
    E.g. if you use [pip](http://pypi.python.org/pypi/pip):
 
    ```
-   pip install-e hg+https://code.google.com/r/avalentinoit-numexpr#egg=numexpr
+   pip install -e hg+https://code.google.com/r/avalentinoit-numexpr#egg=numexpr
    ```
 
 4. download the [py3k branch](https://github.com/avalentino/PyTables/tree/py3k) of PyTables:
@@ -53,14 +53,9 @@
    ```
    $ cd build/lib.linux-x86_64-3.2
    $ env PYTHONPATH=. python3 tables/tests/test_all.py
-   ...
-   Ran 5081 tests in 43.592s
-
-   FAILED (failures=214, errors=2903)
    ```
-   **NOTE**: in this example we are assuming to work on a X86_64 GNU/Linux platform with Python 3.2.
 
-   **NOTE**: currently (oct. 2012) still 1691 of 5081 tests fail :(. 
+   **NOTE**: in this example we are assuming to work on a X86_64 GNU/Linux platform with Python 3.2.
 
 ## Setup of the MSC compiler (64bit)
 
