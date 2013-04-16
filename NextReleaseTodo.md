@@ -25,8 +25,8 @@ Here it is a tentative to do list for PyTables 3:
 * new PEP8 complian API ([gh-103](https://github.com/PyTables/PyTables/issues/103), [gh-224](https://github.com/PyTables/PyTables/issues/224)) -- **DONE**
 * update docs and examples ([gh-224](https://github.com/PyTables/PyTables/issues/227), [gh-227](https://github.com/PyTables/PyTables/issues/227), [gh-228](https://github.com/PyTables/PyTables/issues/228), [gh-229](https://github.com/PyTables/PyTables/issues/229)) -- **IN PROGRESS**
 * fix numexpr related issues ([gh-117](https://github.com/PyTables/PyTables/issues/117), [gh-199](https://github.com/PyTables/PyTables/issues/199)) -- **TBC**
-* address things that probably cannot be done but need at leas a deprecation ([gh-195](https://github.com/PyTables/PyTables/issues/195))
+* address things that probably cannot be done but need at leas a deprecation ([gh-195](https://github.com/PyTables/PyTables/issues/195)) -- **TODO**
 * review the filenode API, probably it should be more similar to the std ˆˆˆioˆˆˆ API.
-  If an API change is required then we should deprecate the current implementation in PyTables 3.0
+  If an API change is required then we should deprecate the current implementation in PyTables 3.0  -- **TODO**
 
 ...
