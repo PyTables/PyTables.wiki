@@ -21,5 +21,5 @@ Here it is a tentative to do list for PyTables 3:
 * ensure that HDF5 files generated with Python 2 can be correctly opened with Python 3 (and vice versa)
 * bump the format version (some of are no more supported)
 * update ptrepack to handle issues related to the new format version
-* ensure that all the required SW work (enough) on python3
+* ensure that all the required SW work (enough) on python3 -- **DONE**
 * ...
