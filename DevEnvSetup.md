@@ -10,25 +10,23 @@
    **NOTE**: in newer versions of Ubuntu and Debian the package for the HDF5 library has been renamed into  libhdf5-dev
 
 2. install [Cython](http://www.cython.org) for Python 3
-3. currently (oct. 2012) numexpr still doesn't support Python 3.
-   A development version that mostly works on Python 3 can be downloaded form [here](http://code.google.com/r/avalentinoit-numexpr/source/checkout).
-
+3. install [numexpr](http://code.google.com/p/numexpr) >= 2.1.
    E.g. if you use [pip](http://pypi.python.org/pypi/pip):
 
    ```
-   pip install -e hg+https://code.google.com/r/avalentinoit-numexpr#egg=numexpr
+   pip install numexpr
    ```
 
-4. download the [py3k branch](https://github.com/avalentino/PyTables/tree/py3k) of PyTables:
+4. download the [development branch](https://github.com/PyTables/PyTables/tree/develop) of PyTables:
 
    ```
-   git clone -b py3k git@github.com:avalentino/PyTables.git
+   git clone -b develop git@github.com:PyTables/PyTables.git
 
    ```
    for the ones who do not have a GitHub account:
 
    ```
-   git clone -b py3k git://github.com/avalentino/PyTables.git
+   git clone -b py3k git://github.com/PyTables/PyTables.git
    ```
 
 5. build PyTables:
