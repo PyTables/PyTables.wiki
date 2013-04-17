@@ -2,7 +2,7 @@ The next major release of PyTables will be PyTables 3.0 and it will probably inc
 
 Here it is a tentative to do list for PyTables 3:
 
-* remove all deprecated code (**NOTE**: this changes break the API):
+* remove all deprecated code (NOTE: this changes break the API):
   - is_pro - **DONE**
   - Numeric (see [gh-108](https://github.com/PyTables/PyTables/issues/108)) - **DONE**
   - numarray and nra (see [gh-107](https://github.com/PyTables/PyTables/issues/107)) - **DONE**
