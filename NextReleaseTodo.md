@@ -2,8 +2,7 @@ The next major release of PyTables will be PyTables 3.0 and it will probably inc
 
 Here it is a tentative to do list for PyTables 3:
 
-* remove all deprecated code:
-
+* remove all deprecated code (**NOTE**: this changes break the API):
   - is_pro - **DONE**
   - Numeric (see [gh-108](https://github.com/PyTables/PyTables/issues/108)) - **DONE**
   - numarray and nra (see [gh-107](https://github.com/PyTables/PyTables/issues/107)) - **DONE**
@@ -11,10 +10,12 @@ Here it is a tentative to do list for PyTables 3:
   - MAX_THREADS (see [gh-147](https://github.com/PyTables/PyTables/issues/147)) - **DONE**
   - remove `__version__` form modules (see [gh-112](https://github.com/PyTables/PyTables/issues/112)) - **DONE**
 
-  **NOTE**: the above changes break the API.
-
 * start working an a good setup for 2to3 -- **DONE**
-* handle str/unicode issues (see also [gh-42](https://github.com/PyTables/PyTables/issues/42), [gh-64](https://github.com/PyTables/PyTables/issues/64), [gh-128](https://github.com/PyTables/PyTables/issues/128), [gh-151](https://github.com/PyTables/PyTables/issues/151)) -- **TBC**
+* handle str/unicode issues:
+  - [gh-42](https://github.com/PyTables/PyTables/issues/42),
+    [gh-64](https://github.com/PyTables/PyTables/issues/64) -- **DONE**
+  - [gh-128](https://github.com/PyTables/PyTables/issues/128) -- **TODO**
+  - [gh-151](https://github.com/PyTables/PyTables/issues/151) -- **POSTPONED**
 * full support to unicode HDF5 object names -- **TBC**
 * native support for unicode attributes -- **DONE**
 * (optional) open a new branch in the repo (see [this fork](https://github.com/avalentino/PyTables/tree/py3k)) -- **DONE**
@@ -26,7 +27,6 @@ Here it is a tentative to do list for PyTables 3:
 * update docs and examples ([gh-224](https://github.com/PyTables/PyTables/issues/227), [gh-227](https://github.com/PyTables/PyTables/issues/227), [gh-228](https://github.com/PyTables/PyTables/issues/228), [gh-229](https://github.com/PyTables/PyTables/issues/229)) -- **IN PROGRESS**
 * fix numexpr related issues ([gh-117](https://github.com/PyTables/PyTables/issues/117), [gh-199](https://github.com/PyTables/PyTables/issues/199)) -- **TBC**
 * address things that probably cannot be done but need at leas a deprecation ([gh-195](https://github.com/PyTables/PyTables/issues/195)) -- **TODO**
-* review the filenode API, probably it should be more similar to the std ˆˆˆioˆˆˆ API.
+* review the filenode API, probably it should be more similar to the std ```io``` API.
   If an API change is required then we should deprecate the current implementation in PyTables 3.0  -- **TODO**
-
-...
+* ...
