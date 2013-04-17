@@ -8,8 +8,8 @@ Here it is a tentative to do list for PyTables 3:
   - numarray and nra (see [gh-107](https://github.com/PyTables/PyTables/issues/107)) - **DONE**
   - netcdf3 (see [gh-68](https://github.com/PyTables/PyTables/issues/68)) - **DONE**
   - MAX_THREADS (see [gh-147](https://github.com/PyTables/PyTables/issues/147)) - **DONE**
-  - remove `__version__` form modules (see [gh-112](https://github.com/PyTables/PyTables/issues/112)) - **DONE**
-
+  - remove `__version__` form modules (see 
+    [gh-112](https://github.com/PyTables/PyTables/issues/112)) - **DONE**
 * start working an a good setup for 2to3 -- **DONE**
 * handle str/unicode issues:
   - [gh-42](https://github.com/PyTables/PyTables/issues/42),
@@ -18,15 +18,25 @@ Here it is a tentative to do list for PyTables 3:
   - [gh-151](https://github.com/PyTables/PyTables/issues/151) -- **POSTPONED**
 * full support to unicode HDF5 object names -- **TBC**
 * native support for unicode attributes -- **DONE**
-* (optional) open a new branch in the repo (see [this fork](https://github.com/avalentino/PyTables/tree/py3k)) -- **DONE**
-* ensure that HDF5 files generated with Python 2 can be correctly opened with Python 3 (and vice versa) -- **TODO**
+* (optional) open a new branch in the repo (see
+  [this fork](https://github.com/avalentino/PyTables/tree/py3k)) -- **DONE**
+* ensure that HDF5 files generated with Python 2 can be correctly opened with Python 3
+  (and vice versa) -- **TODO**
 * bump the format version (some of are no more supported) -- **TODO**
 * update ptrepack to handle issues related to the new format version -- **TODO**
 * ensure that all the required SW work (enough) on python3 -- **DONE**
-* new PEP8 complian API ([gh-103](https://github.com/PyTables/PyTables/issues/103), [gh-224](https://github.com/PyTables/PyTables/issues/224)) -- **DONE**
-* update docs and examples ([gh-224](https://github.com/PyTables/PyTables/issues/227), [gh-227](https://github.com/PyTables/PyTables/issues/227), [gh-228](https://github.com/PyTables/PyTables/issues/228), [gh-229](https://github.com/PyTables/PyTables/issues/229)) -- **IN PROGRESS**
-* fix numexpr related issues ([gh-117](https://github.com/PyTables/PyTables/issues/117), [gh-199](https://github.com/PyTables/PyTables/issues/199)) -- **TBC**
-* address things that probably cannot be done but need at leas a deprecation ([gh-195](https://github.com/PyTables/PyTables/issues/195)) -- **TODO**
-* review the filenode API, probably it should be more similar to the std ```io``` API.
-  If an API change is required then we should deprecate the current implementation in PyTables 3.0  -- **TODO**
+* new PEP8 complian API ([gh-103](https://github.com/PyTables/PyTables/issues/103),
+  [gh-224](https://github.com/PyTables/PyTables/issues/224)) -- **DONE**
+* update docs and examples ([gh-224](https://github.com/PyTables/PyTables/issues/227),
+  [gh-227](https://github.com/PyTables/PyTables/issues/227),
+  [gh-228](https://github.com/PyTables/PyTables/issues/228),
+  [gh-229](https://github.com/PyTables/PyTables/issues/229)) -- **IN PROGRESS**
+* fix numexpr related issues ([gh-117](https://github.com/PyTables/PyTables/issues/117),
+  [gh-199](https://github.com/PyTables/PyTables/issues/199)) -- **TBC**
+* address things that probably cannot be done but need at leas a deprecation
+  ([gh-195](https://github.com/PyTables/PyTables/issues/195)) -- **TODO**
+* review the filenode API, probably it should be more similar to the std ```io``` API
+  ([gh-191](https://github.com/PyTables/PyTables/issues/191)).
+  If an API change is required then we should deprecate the current implementation in 
+  PyTables 3.0  -- **TODO**
 * ...
