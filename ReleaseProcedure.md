@@ -14,7 +14,7 @@ Instructions to publish PyTables 2.x versions
   modern machines. For quick testing, you may want to run the light tests (i.e. 
   remove the 'heavy' parameter above).
 
-  Usually it is sufficient to test just for latest releases of requires SW (pyhton2_, 
+  Usually it is sufficient to test just for latest releases of requires SW (python2_, 
   HDF5_, cython_, numpy_, numexpr_, zlib_, bzip2_, lzo_, blosc_).  
   In case of backward incompatibilities, users usually complain during the "release 
   candidate" stage.
@@ -56,7 +56,7 @@ Instructions to publish PyTables 2.x versions
   + Announce in pytables.org and github main pages
   + Register the new package in PyPI
   + Send announcement to pytables-announce with CC to pytables-users
-  + Wait 24 hours to give the user a change to test the new package
+  + Wait 24 hours to give users a chance to test the new package
   + If everything goes well, execute the post-release actions
   + Do a general announcement to:
      - hdf-forum@hdfgroup.org
