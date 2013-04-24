@@ -44,7 +44,7 @@
    $ python3 setup.py build_ext --inplace
    ```
 
-   as described in the [Users' Guide](http://pytables.github.com/usersguide/installation.html#pytables-package-installation), will not perform the 2to3 conversion.
+   as described in the [Users' Guide](http://pytables.github.io/usersguide/installation.html#pytables-package-installation), will not perform the 2to3 conversion.
 
 6. run the test suite:
 
