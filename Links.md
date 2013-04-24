@@ -1,6 +1,6 @@
 * [Project Home Page](http://www.pytables.org)
 * [GitHub Project Page](https://github.com/PyTables)
-* [Online HTML Documentation](http://pytables.github.com)
+* [Online HTML Documentation](http://pytables.github.io)
 * [Download area](http://sourceforge.net/projects/pytables/files/pytables)
 * [Git Repository browser](https://github.com/PyTables/PyTables)
 * Continuous integration
