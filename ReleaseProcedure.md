@@ -33,12 +33,14 @@ Instructions to publish PyTables 2.x versions
   do contain notes about the most important changes.
 
 - Generate a tarball with the version to release, the MD5 checksum file,
-  PDF doc and HTML doc tarball:
+  PDF doc and HTML doc tarballs:
+
   + $ git clone git@github.com:PyTables/PyTables.git
   + $ git checkout the_branch_to_release
   + $ make dist
 
 - Generate binaries for Win
+
   + Generate binary packages for Python 2.6 and 2.7 (using MSVC 2008) with
     distutils and NSIS
   + *Test* packages in Win
@@ -57,18 +59,21 @@ Instructions to publish PyTables 2.x versions
 
 - Tag the release on github
 
-- Post release commit on github: 
+- Post release commit on github:
+
   + update the 'release notes', 
   + the announce file template
   + update the `VERSION` file (--> VERSION+1.dev)
 
 - Announcing
+
   + Announce in pytables.org and github main pages
   + Register the new package in PyPI
   + Send announcement to pytables-announce with CC to pytables-users
   + Wait 24 hours to give users a chance to test the new package
   + If everything goes well, execute the post-release actions
   + Do a general announcement to:
+
      - hdf-forum@hdfgroup.org
      - numpy-discussion@scipy.org
      - python-announce-list@python.org
