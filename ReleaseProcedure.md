@@ -2,7 +2,17 @@
 Instructions to publish PyTables 2.x versions
 =============================================
 
-- Test the code on all the target platforms::
+- Test the code on all the target platforms:: 
+
+    $ make heavycheck
+
+  to run the complete test suite or::
+
+    $ make check
+
+  for the reduced but still complete test suite.
+
+  In alternative under python 2 the following command can be used::
 
     $ env PYTHONPATH=.:$PYTHONPATH python -c "import tables; tables.test('heavy')"
 
