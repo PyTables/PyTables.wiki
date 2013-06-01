@@ -1,10 +1,13 @@
 ```rst
-Instructions to publish PyTables 2.x versions
+Instructions to publish PyTables 3.x versions
 =============================================
 
-- Test the code on all the target platforms:: 
+- Test the code on all the target platforms and all python versions:: 
 
-    $ make heavycheck
+    $ make heavycheck      # uses the default python interpreter
+    $ make PYTHON=python3 heavycheck
+    $ make PYTHON=python-dbg heavycheck
+    $ make PYTHON=python3-dbg heavycheck
 
   to run the complete test suite or::
 
