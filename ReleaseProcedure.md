@@ -56,6 +56,10 @@ Instructions to publish PyTables 3.x versions
     by third party packagers like Christoph Gohlke (http://www.lfd.uci.edu/~gohlke/pythonlibs)
     and also by distributions like `Python(x,y)`_, ActiveState_ or Enthought_.
 
+- Register the new package in PyPI
+
+   + $ python setup.py register
+
 - Upload the next packages to the download area
 
 - Update the HTML manual on-line
@@ -71,7 +75,6 @@ Instructions to publish PyTables 3.x versions
 - Announcing
 
   + Announce in pytables.org and github main pages
-  + Register the new package in PyPI
   + Send announcement to pytables-announce with CC to pytables-users
   + Wait 24 hours to give users a chance to test the new package
   + If everything goes well, execute the post-release actions
