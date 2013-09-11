@@ -5,7 +5,7 @@
 * [Git Repository browser](https://github.com/PyTables/PyTables)
 
 ## Mailing lists
-* [Users Mailing List](http://lists.sourceforge.net/lists/listinfo/pytables-users)
+* [Users Mailing List](https://groups.google.com/group/pytables-users)
 * [Announce Mailing List](http://lists.sourceforge.net/lists/listinfo/pytables-announce)
 * [Developers Mailing List](https://groups.google.com/group/pytables-dev)
 
@@ -15,4 +15,3 @@
 * [Project Page on SourceForge.net](http://sourceforge.net/projects/pytables) (needs update)
 * [Project page on Launchpad](https://launchpad.net/pytables) (going to be closed)
 * [Old trac site](http://www.pytables.org/trac-bck)
-
