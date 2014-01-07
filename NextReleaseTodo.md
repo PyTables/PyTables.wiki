@@ -4,12 +4,12 @@
   long doubles.  Closed by [PR 300](https://github.com/PyTables/PyTables/issues/300).
   See also [gh-275](https://github.com/PyTables/PyTables/issues/275) and
   [gh-290](https://github.com/PyTables/PyTables/issues/290) -- **DONE**
-* remove the file cache mechanism (see [gh-130](https://github.com/PyTables/PyTables/issues/130),
+* remove the file cache mechanism (see [PR 314](https://github.com/PyTables/PyTables/issues/314) and
+  [PR 280](https://github.com/PyTables/PyTables/issues/280), see also
+  [gh-130](https://github.com/PyTables/PyTables/issues/130),
   [gh-129](https://github.com/PyTables/PyTables/issues/129),
   [gh-292](https://github.com/PyTables/PyTables/issues/292), and
-  [gh-216](https://github.com/PyTables/PyTables/issues/216)) -- **NEEDS MERGE** (see
-  [PR 314](https://github.com/PyTables/PyTables/issues/314) and
-  [PR 280](https://github.com/PyTables/PyTables/issues/280))
+  [gh-216](https://github.com/PyTables/PyTables/issues/216)) -- **NEEDS MERGE**
 * new node cache and compatibility with Python 3.4 (see 
   [PR 311](https://github.com/PyTables/PyTables/issues/311)) -- **NEEDS MERGE**
 
