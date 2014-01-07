@@ -12,7 +12,7 @@
   [gh-216](https://github.com/PyTables/PyTables/issues/216)) -- **NEEDS MERGE**
 * new node cache and compatibility with Python 3.4 (see 
   [PR 311](https://github.com/PyTables/PyTables/issues/311)) -- **NEEDS MERGE**
-
+* update internal blosc to v.1.3.0 -- **TODO**
 
 ## TODO list for PyTables 3.0 (done)
 
