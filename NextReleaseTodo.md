@@ -1,6 +1,18 @@
-TBW
+## TODO list for PyTables 3.1 (**DRAFT** proposal)
 
-# TODO list for PyTables 3.0 (done)
+* workaround for broken support of HDF5 < 1.8.12 (only with new compilers like gcc 4.8 etc) for
+  long doubles.  Closed by [PR 300](https://github.com/PyTables/PyTables/issues/300).
+  See also [gh-275](https://github.com/PyTables/PyTables/issues/275) and
+  [gh-290](https://github.com/PyTables/PyTables/issues/290) -- **DONE**
+* remove the file cache mechanism (see [gh-130](https://github.com/PyTables/PyTables/issues/130),
+  [gh-129](https://github.com/PyTables/PyTables/issues/129),
+  [gh-292](https://github.com/PyTables/PyTables/issues/292), and
+  [gh-216](https://github.com/PyTables/PyTables/issues/216)) -- **NEEDS MERGE** (see
+  [PR 314](https://github.com/PyTables/PyTables/issues/314) and
+  [PR 280](https://github.com/PyTables/PyTables/issues/280))
+
+## TODO list for PyTables 3.0 (done)
+
 The next major release of PyTables will be PyTables 3.0 and it will probably include full support to Python 3.
 
 Here it is a tentative to do list for PyTables 3:
