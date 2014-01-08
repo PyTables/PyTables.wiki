@@ -13,6 +13,7 @@
 * new node cache and compatibility with Python 3.4 (see 
   [PR 311](https://github.com/PyTables/PyTables/issues/311)) -- **NEEDS MERGE**
 * update internal blosc to v.1.3.0 -- **TODO**
+* Update pytables.org to point to sphinx docs, copy remaining files from wiki to public location -- **TODO** Anthony
 
 ## TODO list for PyTables 3.0 (done)
 
