@@ -1,4 +1,4 @@
-## TODO list for PyTables 3.1 (**DRAFT** proposal)
+## TODO list for PyTables 3.1
 
 * workaround for broken support of HDF5 < 1.8.12 (only with new compilers like gcc 4.8 etc) for
   long doubles.  Closed by [PR 300](https://github.com/PyTables/PyTables/issues/300).
@@ -14,6 +14,7 @@
   [PR 311](https://github.com/PyTables/PyTables/issues/311)) -- **NEEDS MERGE**
 * update internal blosc to v.1.3.0 -- **DONE**
 * Update pytables.org to point to sphinx docs, copy remaining files from wiki to public location -- **TODO** Anthony
+* Step 2 of the plan to complete the transition to the new API (see also [gh-224](https://github.com/PyTables/PyTables/pull/224)) -- **TODO** Antonio
 
 ## TODO list for PyTables 3.0 (done)
 
