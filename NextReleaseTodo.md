@@ -11,7 +11,7 @@
   [gh-292](https://github.com/PyTables/PyTables/issues/292), and
   [gh-216](https://github.com/PyTables/PyTables/issues/216)) -- **NEEDS MERGE**
 * new node cache and compatibility with Python 3.4 (see 
-  [PR 311](https://github.com/PyTables/PyTables/issues/311)) -- **NEEDS MERGE**
+  [PR 311](https://github.com/PyTables/PyTables/issues/311)) -- **DONE**
 * update internal blosc to v.1.3.0 -- **DONE**
 * Update pytables.org to point to sphinx docs, copy remaining files from wiki to public location -- **TODO** Anthony
 * Step 2 of the plan to complete the transition to the new API (see also [gh-224](https://github.com/PyTables/PyTables/pull/224)) -- **DONE**
