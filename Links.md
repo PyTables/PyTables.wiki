@@ -1,5 +1,6 @@
 * [Project Home Page](http://www.pytables.org)
 * [Online HTML Documentation](http://pytables.github.io)
+* [Online HTML Documentation](http://pytables.github.io/latest) (development version)
 * [Download area](http://sourceforge.net/projects/pytables/files/pytables)
 
 ## Mailing lists
