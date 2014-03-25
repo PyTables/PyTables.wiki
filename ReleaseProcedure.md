@@ -35,6 +35,8 @@ Instructions to publish PyTables 3.x versions
 - Make sure that ``ANNOUNCE.txt.in`` and ``RELEASE-NOTES.txt``
   do contain notes about the most important changes.
 
+- Update the "Release timeline" section in ``doc/source/release_notes.rst``.
+
 - Generate a tarball with the version to release, the MD5 checksum file,
   PDF doc and HTML doc tarballs:
 
