@@ -5,5 +5,3 @@ Also, be sure to subscribe to the [users' mailing list](https://groups.google.co
 The official documentation is available at http://pytables.org, but development related materials like IRC chat logs will soon be linked from http://pytables.github.io
 
 Remember that the PyTables [Git repository](https://github.com/PyTables/PyTables) is publicly available for up-to-the-minute source.
-
-The old trac site is still available at: http://www.pytables.org/trac-bck
