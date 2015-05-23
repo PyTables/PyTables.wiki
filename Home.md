@@ -6,7 +6,6 @@ Also, be sure to subscribe to the [users' mailing list](https://groups.google.co
 
 # Resources for developers
 
-* [[Development]]
 * [[DevEnvSetup]]
 * [[Release Procedure]]
 * [[DevPolicy]]
