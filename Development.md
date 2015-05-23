@@ -1,7 +1,0 @@
-If you want to follow the development of PyTables and take part in it, you may have a look at the PyTables [project pages](https://github.com/PyTables/PyTables) on GitHub.
-
-Also, be sure to subscribe to the [users' mailing list](https://groups.google.com/group/pytables-users) and/or the [developer's mailing list](https://groups.google.com/group/pytables-dev).
-
-The official documentation is available at http://pytables.org, but development related materials like IRC chat logs will soon be linked from http://pytables.github.io
-
-Remember that the PyTables [Git repository](https://github.com/PyTables/PyTables) is publicly available for up-to-the-minute source.
