@@ -1,6 +1,3 @@
-Instructions to publish PyTables releases
-=========================================
-
 -   Test the code on all the target platforms and all python versions:
 
         $ make heavy check # uses the default python interpreter
