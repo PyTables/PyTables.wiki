@@ -1,4 +1,4 @@
-This wiki is only contains material for developers. User oriented documentation can be found at http://www.pytables.org
+This wiki is only contains material for developers. User oriented documentation can be found on the main website http://www.pytables.org
 
 If you want to follow the development of PyTables and take part in it, you may have a look at the PyTables [project pages](https://github.com/PyTables/PyTables) on GitHub.
 
