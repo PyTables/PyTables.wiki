@@ -11,7 +11,6 @@ Also, be sure to subscribe to the [users' mailing list](https://groups.google.co
 * [[Release Procedure]]
 * [[DevPolicy]]
 * [[Testing]]
-* [[NextReleaseTodo]]
 
 # Links
 
