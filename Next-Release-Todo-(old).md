@@ -1,3 +1,5 @@
+Things listed here are either done or just wishes, I don't think there's anything here that is not in the issues too.
+
 ## TODO list for PyTables 3.1
 
 * workaround for broken support of HDF5 < 1.8.12 (only with new compilers like gcc 4.8 etc) for
