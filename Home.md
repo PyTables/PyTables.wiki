@@ -6,7 +6,7 @@ Also, be sure to subscribe to the [users' mailing list](https://groups.google.co
 
 # Resources for developers
 
-* [[DevEnvSetup]]
+* [[Setup of the MSC compiler (64bit)]]
 * [[Release Procedure]]
 * [[DevPolicy]]
 * [[Testing]]
