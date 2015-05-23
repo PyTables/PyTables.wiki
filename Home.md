@@ -2,7 +2,7 @@ This wiki is only contains material for developers. User oriented documentation 
 
 If you want to follow the development of PyTables and take part in it, you may have a look at the PyTables [project pages](https://github.com/PyTables/PyTables) on GitHub.
 
-Also, be sure to subscribe to the [users' mailing list](https://groups.google.com/group/pytables-users) and/or the [developer's mailing list](https://groups.google.com/group/pytables-dev).
+Also, be sure to subscribe to the [users' mailing list](https://groups.google.com/group/pytables-users) and/or the [developers' mailing list](https://groups.google.com/group/pytables-dev).
 
 # Resources for developers
 
