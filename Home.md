@@ -1,18 +1,16 @@
-Welcome to the PyTables wiki!
+This wiki is only contains material for developers. User oriented documentation can be found at http://www.pytables.org
 
-This wiki is still under construction and, at the moment, it only contains material for developers.
+If you want to follow the development of PyTables and take part in it, you may have a look at the PyTables [project pages](https://github.com/PyTables/PyTables) on GitHub.
 
-User oriented documentation can be found at http://www.pytables.org
+Also, be sure to subscribe to the [users' mailing list](https://groups.google.com/group/pytables-users) and/or the [developer's mailing list](https://groups.google.com/group/pytables-dev).
 
-
-# Pages for developers
+# Resources for developers
 
 * [[Development]]
 * [[DevEnvSetup]]
 * [[Release Procedure]]
 * [[DevPolicy]]
 * [[Testing]]
-* [[Links]]
 * [[NextReleaseTodo]]
 
 # Links
