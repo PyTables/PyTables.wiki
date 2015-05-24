@@ -4,4 +4,6 @@ Note, that the PyTables code base is now largely PEP8 compliant.  We require tha
 * For backwards compatibility, older non-PEP8 compliant APIs may be present as long as they issue approriate deprecation warnings.
 * The power operator (``x**y``) need not have whitespace surrounding it.
 
-Please see also http://pypi.python.org/pypi/pep8, http://pypi.python.org/pypi/pyflakes, etc.  Also note that the ``tables/tests/*.py`` files may require some additional cleanup.
+Please see also http://pypi.python.org/pypi/pep8, http://pypi.python.org/pypi/pyflakes, etc.
+
+Also note that the ``tables/tests/*.py`` files may require some additional cleanup.
