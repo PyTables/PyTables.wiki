@@ -8,7 +8,7 @@ Also, be sure to subscribe to the [users' mailing list](https://groups.google.co
 
 * [[Setup of the MSC compiler (64bit)]]
 * [[Release Procedure]]
-* [[DevPolicy]]
+* [[Python coding style]]
 * [[Testing]]
 
 # Links
