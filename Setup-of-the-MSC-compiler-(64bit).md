@@ -1,4 +1,4 @@
-**WARNING**: this page could be outdated. _Kindly provided by Francesc Alted
+**WARNING**: this page could be outdated.
 
 1. Get the ISO version of VS 2008 (NOT 2010)
 
