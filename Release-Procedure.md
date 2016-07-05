@@ -17,16 +17,6 @@ If possible run the tests under both Python 2 and Python 3. Make sure you run th
 
         $ make dist
 
-- Test the tarball in a clean `virtualenv`: (workflow for using `conda`):
-
-        $ conda create -n test python=3.5 
-        $ pip install dist/tables-x.x.x.tar.gz
-        $ conda env remove -n test
-
-        $ conda create -n test_update python=3.5 pytables
-        $ pip install -U dist/tables-x.x.x.tar.gz
-        $ conda env remove -n test_update
-      
 - use [twine](https://github.com/pypa/twine) to upload the distribution to PyPI
 
         $ twine upload dist/*
