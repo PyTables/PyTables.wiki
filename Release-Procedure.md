@@ -17,20 +17,26 @@ If possible run the tests under both Python 2 and Python 3. Make sure you run th
 
         $ make dist
 
-- use [twine](https://github.com/pypa/twine) to upload the distribution to PyPI
+-   use [twine](https://github.com/pypa/twine) to upload the distribution to PyPI
 
+        $ twine register dist/tables-vX.X.X.tar.gz
         $ twine upload dist/*
+
+-   (Optional) upload wheels to PyPI. 
+    Wheel builders using CI:
+    - Mac OS X: https://github.com/MacPython/pytables-wheels
+    - Windows: https://github.com/tomkooij/pytables-wheel-builder
 
 ## Step 4. Post release
 
 -   Update the HTML manual on-line
 
--   Tag the release on github
+-   Tag the release on github. Add release-notes to tag. Upload pdf and html manual to release.
 
 -   Post release commit on github:
     -   update the 'release notes',
     -   the announce file template
-    -   update the VERSION file (--\> VERSION+1.dev)
+    -   update the VERSION file (--\> VERSION+1-dev)
 
 ## Announcing
 
