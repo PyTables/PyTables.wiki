@@ -19,13 +19,12 @@ If possible run the tests under both Python 2 and Python 3. Make sure you run th
 
 -   use [twine](https://github.com/pypa/twine) to upload the distribution to PyPI
 
-        $ twine register dist/tables-vX.X.X.tar.gz
-        $ twine upload dist/*
+        $ twine upload dist/tables-vX.X.X.tar.gz
 
 -   (Optional) upload wheels to PyPI. 
-    Wheel builders using CI:
-    - Mac OS X: https://github.com/MacPython/pytables-wheels
-    - Windows: https://github.com/tomkooij/pytables-wheel-builder
+    Wheel builders using CI: https://github.com/MacPython/pytables-wheels
+
+-   (Optional) submit a PR to conda-forge: https://github.com/conda-forge/pytables-feedstock
 
 ## Step 4. Post release
 
@@ -43,7 +42,7 @@ If possible run the tests under both Python 2 and Python 3. Make sure you run th
 Post a general announcement to:
     
 - pytables-\*
-- hdf-forum@hdfgroup.org
+- hdf-forum@lists.hdfgroup.org
 - numpy-discussion@scipy.org
 - python-announce-list@python.org
 
