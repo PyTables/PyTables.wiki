@@ -21,9 +21,10 @@ If possible run the tests under both Python 2 and Python 3. Make sure you run th
 
         $ twine upload dist/tables-vX.X.X.tar.gz
 
--   (Optional) upload wheels to PyPI. 
+-   upload wheels to PyPI. 
     Wheel builders using CI: https://github.com/MacPython/pytables-wheels
-
+    Use build-tags to replace sdist, wheels at PyPI: https://github.com/MacPython/wiki/wiki/Build-Tags
+ 
 -   (Optional) submit a PR to conda-forge: https://github.com/conda-forge/pytables-feedstock
 
 ## Step 4. Post release
