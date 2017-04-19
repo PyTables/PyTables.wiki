@@ -29,6 +29,8 @@ If possible run the tests under both Python 2 and Python 3. Make sure you run th
 ## Step 4. Post release
 
 -   Update the HTML manual on-line
+    -  `make html`
+    -  push doc/build/html/* into the pytables.github.io repo
 
 -   Tag the release on github. Add release-notes to tag. Upload pdf and html manual to release.
 
