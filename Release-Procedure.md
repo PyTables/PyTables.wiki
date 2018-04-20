@@ -31,7 +31,7 @@ If possible run the tests under both Python 2 and Python 3. Make sure you run th
 
 -   Update the HTML manual on-line
     -  `make html`
-    -  push doc/build/html/* into the pytables.github.io repo
+    -  Manually copy doc/build/html/* into the pytables.github.io repo, and commit and push the latter
 
 -   Tag the release on github. Add release-notes to tag. Upload pdf and html manual to release.
 
