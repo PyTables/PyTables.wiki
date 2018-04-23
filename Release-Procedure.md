@@ -1,8 +1,12 @@
+## Step 0. Open a Pull Request for merging develop into master.
+
+The Development Team will be aware of the release progress and can help with it.
+
 ## Step 1. Test the code, _really_
 
     $ python -m tables.tests.test_all --heavy
 
-If possible run the tests under both Python 2 and Python 3. Make sure you run the tests in a clean environment with supported versions of the dependencies (most importantly [HDF5](http://hdfgroup.org/HDF5/doc/H5.intro.html) and [cython](http://cython.org)).
+If possible run the tests under both Python 2 and Python 3, and under Linux (or Mac) and Windows. Make sure you run the tests in a clean environment with supported versions of the dependencies (most importantly [HDF5](http://hdfgroup.org/HDF5/doc/H5.intro.html) and [cython](http://cython.org)).
 
 ## Step 2. Update documentation
 
@@ -10,7 +14,15 @@ If possible run the tests under both Python 2 and Python 3. Make sure you run th
 
 -  Update the "Release timeline" section in `doc/source/release_notes.rst`.
 
-## Step 3. Make, test and Upload!
+-  Set VERSION to the appropriate version number.
+
+-  Maybe update docs with copyright dates and something like that.
+
+## Step 3. Merge
+
+Merge develop branch into master and tag the merge commit in master with the version number.
+
+## Step 4. Make, test and Upload!
 
 -  Generate a tarball with the version to release, the MD5 checksum
     file, PDF doc and HTML doc tarballs:
@@ -27,18 +39,16 @@ If possible run the tests under both Python 2 and Python 3. Make sure you run th
  
 -   (Optional) submit a PR to conda-forge: https://github.com/conda-forge/pytables-feedstock
 
-## Step 4. Post release
+## Step 5. Post release
 
 -   Update the HTML manual on-line
     -  `make html`
     -  Manually copy doc/build/html/* into the pytables.github.io repo, and commit and push the latter
 
--   Tag the release on github. Add release-notes to tag. Upload pdf and html manual to release.
-
 -   Post release commit on github:
-    -   update the 'release notes',
+    -   update the 'release notes'
     -   the announce file template
-    -   update the VERSION file (--\> VERSION+1-dev)
+    -   update the VERSION file (--\> VERSION-dev0)
 
 ## Announcing
 
