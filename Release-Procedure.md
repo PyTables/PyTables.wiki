@@ -1,6 +1,10 @@
-## Step 0. Open a Pull Request for merging develop into master.
+## Step 0. Open a Pull Request for merging release branch into master.
 
-The Development Team will be aware of the release progress and can help with it.
+- Fork the project into your Github personal account.
+
+- Set VERSION to the appropriate version number.
+
+- Open a Pull Request. The Development Team will be aware of the release progress and can help with it.
 
 ## Step 1. Test the code, _really_
 
@@ -14,13 +18,11 @@ If possible run the tests under both Python 2 and Python 3, and under Linux (or 
 
 -  Update the "Release timeline" section in `doc/source/release_notes.rst`.
 
--  Set VERSION to the appropriate version number.
-
 -  Maybe update docs with copyright dates and something like that.
 
 ## Step 3. Merge
 
-Merge develop branch into master and tag the merge commit in master with the version number.
+Merge release branch into master and tag the merge commit in master with the version number.
 
 ## Step 4. Make, test and Upload!
 
@@ -29,14 +31,14 @@ Merge develop branch into master and tag the merge commit in master with the ver
 
         $ make dist
 
--   use [twine](https://github.com/pypa/twine) to upload the distribution to PyPI
-
-        $ twine upload dist/tables-vX.X.X.tar.gz
-
--   upload wheels to PyPI. 
+-   Make binary wheels. 
     Wheel builders using CI: https://github.com/MacPython/pytables-wheels
     Use build-tags to replace sdist, wheels at PyPI: https://github.com/MacPython/wiki/wiki/Build-Tags
  
+-   Use [twine](https://github.com/pypa/twine) to upload the distribution and wheels to PyPI
+
+        $ twine upload dist/*
+
 -   (Optional) submit a PR to conda-forge: https://github.com/conda-forge/pytables-feedstock
 
 ## Step 5. Post release
@@ -48,7 +50,7 @@ Merge develop branch into master and tag the merge commit in master with the ver
 -   Post release commit on github:
     -   update the 'release notes'
     -   the announce file template
-    -   update the VERSION file (--\> VERSION-dev0)
+    -   update the VERSION file (--\> VERSION+1.dev0)
 
 ## Announcing
 
