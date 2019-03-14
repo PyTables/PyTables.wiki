@@ -56,9 +56,8 @@ Merge release branch into master and tag the merge commit in master with the ver
 
 Post a general announcement to:
     
-- pytables-\*
-- hdf-forum@lists.hdfgroup.org
-- numpy-discussion@scipy.org
-- python-announce-list@python.org
+- pytables-users
+- pytables-dev
+- Tweet about it and rejoice!
 
 Be nice and include ANN: in the email's subject.
