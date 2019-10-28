@@ -10,7 +10,8 @@
 
     $ python -m tables.tests.test_all --heavy
 
-If possible run the tests under both Python 2 and Python 3, and under Linux (or Mac) and Windows. Make sure you run the tests in a clean environment with supported versions of the dependencies (most importantly [HDF5](http://hdfgroup.org/HDF5/doc/H5.intro.html) and [cython](http://cython.org)).
+If possible run the tests under both Python 2 and Python 3, and under Linux (or Mac) and Windows. Make sure you run the tests in a clean environment with supported versions of the dependencies (most importantly [HDF5](http://hdfgroup.org/HDF5/doc/H5.intro.html) and [cython](http://cython.org)). Note that cython>=0.29.13 is required 
+for python 3.8 compatibility.
 
 ## Step 2. Update documentation
 
