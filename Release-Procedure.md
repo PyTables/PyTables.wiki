@@ -20,7 +20,7 @@ If possible run the tests under Linux (or Mac) and Windows. Make sure you run th
 
 -  Maybe update docs with copyright dates and something like that.
 
--  Update the ANNOUNCE.txt.in
+-  Update the `ANNOUNCE.txt.in`
 
 ## Step 3. Merge
 
