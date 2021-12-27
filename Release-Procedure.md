@@ -2,7 +2,7 @@
 
 - Fork the project into your Github personal account.
 
-- Set VERSION to the appropriate version number.
+- Set the `__version__` to the appropriate value in `tables/__init__.py`.
 
 - Open a Pull Request. The Development Team will be aware of the release progress and can help with it.
 
@@ -10,8 +10,7 @@
 
     $ python -m tables.tests.test_all --heavy
 
-If possible run the tests under Linux (or Mac) and Windows. Make sure you run the tests in a clean environment with supported versions of the dependencies (most importantly [HDF5](http://hdfgroup.org/HDF5/doc/H5.intro.html) and [cython](http://cython.org)). Note that cython>=0.29.13 is required 
-for python 3.8 compatibility.
+If possible run the tests under Linux (or Mac) and Windows. Make sure you run the tests in a clean environment with supported versions of the dependencies (most importantly [HDF5](http://hdfgroup.org/HDF5/doc/H5.intro.html) and [cython](http://cython.org)). Note that cython>=0.29.21 is required.
 
 ## Step 2. Update documentation
 
@@ -20,6 +19,8 @@ for python 3.8 compatibility.
 -  Update the "Release timeline" section in `doc/source/release_notes.rst`.
 
 -  Maybe update docs with copyright dates and something like that.
+
+-  Update the ANNOUNCE.txt.in
 
 ## Step 3. Merge
 
@@ -33,11 +34,11 @@ Merge release branch into master and tag the merge commit in master with the ver
         $ make dist
 
 -   Make binary wheels. 
-    Wheel builders using CI: https://github.com/MacPython/pytables-wheels
-    Use build-tags to replace sdist, wheels at PyPI: https://github.com/MacPython/wiki/wiki/Build-Tags
+    Wheels are available as GHA artifacts of `releases/**` and `master` branches.
  
 -   Use [twine](https://github.com/pypa/twine) to upload the distribution and wheels to PyPI
-
+ 
+        $ twine check dist/*
         $ twine upload dist/*
 
 -   (Optional) submit a PR to conda-forge: https://github.com/conda-forge/pytables-feedstock
