@@ -8,7 +8,7 @@
 
 ## Step 1. Test the code, _really_
 
-    $ python -m tables.tests.test_all --heavy
+    $ python3 -m tables.tests.test_all --heavy
 
 If possible run the tests under Linux (or Mac) and Windows. Make sure you run the tests in a clean environment with supported versions of the dependencies (most importantly [HDF5](http://hdfgroup.org/HDF5/doc/H5.intro.html) and [cython](http://cython.org)). Note that cython>=0.29.21 is required.
 
@@ -52,7 +52,7 @@ Merge release branch into master and tag the merge commit in master with the ver
 -   Post release commit on github:
     -   update the 'release notes'
     -   the announce file template
-    -   update the VERSION file (--\> VERSION+1.dev0)
+    -   update the `__version__` in `tables/__init__.py` file (--\> __version__+1.dev0)
 
 ## Announcing
 
