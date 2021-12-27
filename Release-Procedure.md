@@ -52,7 +52,7 @@ Merge release branch into master and tag the merge commit in master with the ver
 -   Post release commit on github:
     -   update the 'release notes'
     -   the announce file template
-    -   update the `__version__` in `tables/__init__.py` file (--\> __version__+1.dev0)
+    -   update the `__version__` in `tables/__init__.py` file (--\> `__version__`+1.dev0)
 
 ## Announcing
 
