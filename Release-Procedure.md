@@ -10,7 +10,7 @@
 
     $ python3 -m tables.tests.test_all --heavy
 
-If possible run the tests under Linux (or Mac) and Windows. Make sure you run the tests in a clean environment with supported versions of the dependencies (most importantly [HDF5](http://hdfgroup.org/HDF5/doc/H5.intro.html) and [cython](http://cython.org)). Note that cython>=0.29.21 is required.
+If possible run the tests under Linux (or Mac) and Windows. Make sure you run the tests in a clean environment with supported versions of the dependencies (most importantly [HDF5](http://hdfgroup.org/HDF5/doc/H5.intro.html) and [cython](http://cython.org)). Note that cython>=0.29.32 is required for PyTables > 3.8.0.
 
 ## Step 2. Update documentation
 
