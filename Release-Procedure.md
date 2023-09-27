@@ -2,7 +2,7 @@
 
 - Fork the project into your Github personal account.
 
-- Set the `__version__` to the appropriate value in `tables/__init__.py`.
+- Set the `__version__` to the appropriate value in `tables/_version.py`.
 
 - Open a Pull Request. The Development Team will be aware of the release progress and can help with it.
 
