@@ -29,12 +29,15 @@ Merge release branch into master and tag the merge commit in master with the ver
 ## Step 4. Make, test and Upload!
 
 -  Generate a tarball with the version to release, the MD5 checksum
-    file, PDF doc and HTML doc tarballs:
+   file, PDF doc and HTML doc tarballs
+   (`pytables-<VERSION>.md5`, `RELEASE_NOTES-<VERSION>.rst`, `pytablesmanual-<VERSION>.pdf` and `pytablesmanual-<VERSION>-html.tar.gz`,
+   which are also available as GHA artifacts from the "Wheels" workflow of `releases/**` and `master` branches):
 
         $ make dist
 
--   Make binary wheels. 
-    Wheels are available as GHA artifacts of `releases/**` and `master` branches.
+-   Make binary wheels
+    (`tables-<VERSION>-<PYTHON>-<OS>_<ARCH>.whl`,
+    which are also available as GHA artifacts from the "Wheels" workflow of `releases/**` and `master` branches).
  
 -   Use [twine](https://github.com/pypa/twine) to upload the distribution and wheels to PyPI
  
@@ -46,7 +49,7 @@ Merge release branch into master and tag the merge commit in master with the ver
 ## Step 5. Post release
 
 -   Update the HTML manual on-line
-    -  `make html`
+    -  `make html`, or use `pytablesmanual-<VERSION>-html.tar.gz` available in GHA artifacts from the "Wheels" workflow of `releases/**` and `master` branches
     -  Manually copy doc/build/html/* into the pytables.github.io repo, and commit and push the latter
 
 -   Post release commit on github:
