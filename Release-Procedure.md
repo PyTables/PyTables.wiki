@@ -52,10 +52,10 @@ Merge release branch into master and tag the merge commit in master with the ver
     -  `make html`, or use `pytablesmanual-<VERSION>-html.tar.gz` available in GHA artifacts from the "Wheels" workflow of `releases/**` and `master` branches
     -  Manually copy doc/build/html/* into the pytables.github.io repo, and commit and push the latter
 
--   Post release commit on github:
-    -   update the 'release notes'
-    -   the announce file template
+-   Post release commit on github (see previous ones):
     -   update the `__version__` in `tables/__init__.py` file (--\> `__version__`+1.dev0)
+    -   update the 'release notes' with a section for `__version__`+1.dev0
+    -   restore the announce file template
 
 ## Announcing
 
