@@ -56,7 +56,7 @@ Merge release branch into master and tag the merge commit in master with the ver
 
 -   Update the HTML manual on-line
     -  `make html`, or unpack `pytablesmanual-<VERSION>-html.tar.gz` available in GHA artifacts (see above)
-    -  Manually copy `doc/html/*` into the pytables.github.io repo, and commit and push the latter
+    -  Manually copy `doc/html/*` into the `pytables.github.io` repo (keep additional files in the repo), commit with "Update to PyTables v\<VERSION\>" and push the latter
 
 -   Post release commit on github (see previous ones):
     -   update the `__version__` in `tables/__init__.py` file (--\> `__version__`+1.dev0)
