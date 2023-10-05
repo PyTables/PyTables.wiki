@@ -61,6 +61,12 @@ Merge release branch into master and tag the merge commit in master with the ver
     - Test that the manual can be browsed online by running `python -m http.server` in `doc/html`, then browsing to http://localhost:8000/ (esp. test the search function, see #994)
     -  Manually copy `doc/html/*` into the `pytables.github.io` repo (keep additional files in the repo), commit with "Update to PyTables v\<VERSION\>" and push the latter
 
+-   Create a new release in GitHub from the release tag, make it latest, with title "Release v\<VERSION\>", in the body paste the release notes block for this particular version (including its heading "Changes from X to Y"). You'll need to convert the reST to MarkDown,some hints:
+    - Unwrap split lines.
+    - Replace `:PR:.\([0-9]+\).` with `#\1`
+    - Replace `:issue:.\([0-9]+\).` with `#\1`
+    - Replace `:commit:.\([0-9]+\).` with `commit \1`
+
 -   Post release commit on github (see previous ones):
     -   update the `__version__` in `tables/__init__.py` file (--\> `__version__`+1.dev0)
     -   update the 'release notes' with a section for `__version__`+1.dev0
