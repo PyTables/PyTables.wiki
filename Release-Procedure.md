@@ -26,23 +26,29 @@ If possible run the tests under Linux (or Mac) and Windows. Make sure you run th
 
 Merge release branch into master and tag the merge commit in master with the version number.
 
-## Step 4. Make, test and Upload!
+## Step 4. Make, test and upload!
+
+**Note:** The files generated below are also available as GHA artifacts from the "Wheels" workflow of `releases/**` and `master` branches. Thus, the two first (building) steps can be skipped by downloading and unpacking the `artifact.zip` archive.
 
 -  Generate a tarball with the version to release, the MD5 checksum
    file, PDF doc and HTML doc tarballs
-   (`pytables-<VERSION>.md5`, `RELEASE_NOTES-<VERSION>.rst`, `pytablesmanual-<VERSION>.pdf` and `pytablesmanual-<VERSION>-html.tar.gz`,
-   which are also available as GHA artifacts from the "Wheels" workflow of `releases/**` and `master` branches):
+   (`pytables-<VERSION>.md5`, `RELEASE_NOTES-<VERSION>.rst`, `pytablesmanual-<VERSION>.pdf` and `pytablesmanual-<VERSION>-html.tar.gz`):
 
         $ make dist
 
 -   Make binary wheels
-    (`tables-<VERSION>-<PYTHON>-<OS>_<ARCH>.whl`,
-    which are also available as GHA artifacts from the "Wheels" workflow of `releases/**` and `master` branches).
+    (`tables-<VERSION>-<PYTHON>-<OS>_<ARCH>.whl`).
  
--   Use [twine](https://github.com/pypa/twine) to upload the distribution and wheels to PyPI
+-   Use [twine](https://github.com/pypa/twine) to upload the distribution and wheels to PyPI.
+    If you made the files yourself:
  
         $ twine check dist/*
         $ twine upload dist/*
+
+    If you unpacked `artifact.zip` from GHA (in the current directory):
+
+        $ twine check tables-<VERSION>.tar.gz tables-<VERSION>-*.whl
+        $ twine upload tables-<VERSION>.tar.gz tables-<VERSION>-*.whl
 
 -   (Optional) submit a PR to conda-forge: https://github.com/conda-forge/pytables-feedstock
 
