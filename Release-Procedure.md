@@ -76,8 +76,8 @@ Merge release branch into master and tag the merge commit in master with the ver
 
 Post a general announcement to:
     
-- pytables-users
-- pytables-dev
-- Tweet about it and rejoice!
+- [pytables-users](https://groups.google.com/g/pytables-users)
+- [pytables-dev](https://groups.google.com/g/pytables-dev)
+- Tweet or toot about it and rejoice!
 
-Be nice and include ANN: in the email's subject.
+Be nice and include ANN: in the email's subject. Also remember that you can subscribe without a Google account by sending an email to `GROUP-NAME+subscribe@googlegroups.com`.
