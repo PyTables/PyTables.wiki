@@ -72,6 +72,12 @@ Merge release branch into master and tag the merge commit in master with the ver
     -   update the 'release notes' with a section for `__version__`+1.dev0
     -   restore the announce file template
 
+-   Update the [milestones](https://github.com/PyTables/PyTables/milestones) in github:
+    -   update the milestone to match the final version number (if needed)
+    -   create a new milestone for the next release
+    -   move remaining issue associated to the current milestone to the next one
+    -   close the current milestone 
+
 ## Announcing
 
 Post a general announcement to:
