@@ -61,16 +61,16 @@ Merge release branch into `master` and tag the merge commit with the version num
     - Test that the manual can be browsed online by running `python -m http.server` in `doc/html`, then browsing to http://localhost:8000/ (esp. check that the "Library Reference" does contain docstrings and not just headers, and do test the search function, see #994)
     -  Manually copy `doc/html/*` into the `pytables.github.com` repo (keep additional files in the repo, e.g. `rsync -a /path/to/doc/html/ /path/to/pytables.github.com/`), commit with "Update to PyTables v\<VERSION\>" and push the latter
 
--   Create a new release in GitHub from the release tag, make it latest, with title "Release v\<VERSION\>", in the body paste the release notes block for this particular version (including its heading "Changes from X to Y"). You'll need to convert the reST to MarkDown,some hints:
+-   Create a new release in GitHub from the release tag, make it latest, with title "Release v\<VERSION\>", in the body paste the release notes block for this particular version (including its heading "Changes from X to Y"). You'll need to convert the reST to MarkDown, some hints:
     - Unwrap split lines.
     - Replace `:PR:.\([0-9]+\).` with `#\1`
     - Replace `:issue:.\([0-9]+\).` with `#\1`
     - Replace `:commit:.\([0-9]+\).` with `commit \1`
 
--   Post release commit on github (see previous ones):
+-   Create a post-release commit on github (see previous ones, use comment "Post-vX.Y.Z release actions done") and push it:
     -   update the `__version__` in `tables/__init__.py` file (--\> `__version__`+1.dev0)
-    -   update the 'release notes' with a section for `__version__`+1.dev0
-    -   restore the announce file template
+    -   update the release notes with a section for `__version__`+1.dev0 (with the placeholder line)
+    -   restore the announce file template (with the placeholder line)
 
 -   Update the [milestones](https://github.com/PyTables/PyTables/milestones) in github:
     -   update the milestone to match the final version number (if needed)
