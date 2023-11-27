@@ -59,7 +59,7 @@ Merge release branch into `master` and tag the merge commit with the version num
 -   Update the HTML manual on-line
     -  `make html`, or unpack `pytablesmanual-<VERSION>-html.tar.gz` available in GHA artifacts (see above)
     - Test that the manual can be browsed online by running `python -m http.server` in `doc/html`, then browsing to http://localhost:8000/ (esp. check that the "Library Reference" does contain docstrings and not just headers, and do test the search function, see #994)
-    -  Manually copy `doc/html/*` into the `pytables.github.io` repo (keep additional files in the repo), commit with "Update to PyTables v\<VERSION\>" and push the latter
+    -  Manually copy `doc/html/*` into the `pytables.github.com` repo (keep additional files in the repo, e.g. `rsync -a /path/to/doc/html/ /path/to/pytables.github.com/`), commit with "Update to PyTables v\<VERSION\>" and push the latter
 
 -   Create a new release in GitHub from the release tag, make it latest, with title "Release v\<VERSION\>", in the body paste the release notes block for this particular version (including its heading "Changes from X to Y"). You'll need to convert the reST to MarkDown,some hints:
     - Unwrap split lines.
