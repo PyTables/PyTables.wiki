@@ -24,7 +24,7 @@ If possible run the tests under Linux (or Mac) and Windows. Make sure you run th
 
 ## Step 3. Merge
 
-Merge release branch into master and tag the merge commit in master with the version number.
+Merge release branch into `master` and tag the merge commit with the version number; if possible, create a signed and annotated tag: `git tag -s -a -m 'PyTables vX.Y.Z' vX.Y.Z master`. Push the tag and `master`: `git push origin vX.Y.Z master`.
 
 ## Step 4. Make, test and upload!
 
