@@ -86,4 +86,6 @@ Post a general announcement to:
 - [pytables-dev](https://groups.google.com/g/pytables-dev)
 - Tweet or toot about it and rejoice!
 
-Be nice and include ANN: in the email's subject. Also remember that you can subscribe without a Google account by sending an email to `GROUP-NAME+subscribe@googlegroups.com`.
+Be nice and include ANN: in the email's subject (e.g. "ANN: PyTables X.Y.Z released"); you may use the `ANNOUNCE.txt.in` of the release-tagged commit, be careful to replace every occurrence of `@VERSION` with `X.Y.Z`.
+
+Also remember that you can subscribe without a Google account by sending an email to `GROUP-NAME+subscribe@googlegroups.com`.
