@@ -28,7 +28,7 @@ Merge release branch into `master` and tag the merge commit with the version num
 
 ## Step 4. Make, test and upload!
 
-**Note:** The files generated below are also available as GHA artifacts from the "Wheels" workflow of `releases/**` and `master` branches. Thus, the two first (building) steps can be skipped by downloading and unpacking the `artifact.zip` archive *into an empty directory*.
+**Note:** The files generated below are also available as GHA artifacts from the "Wheels" workflow of `releases/**` and `master` branches, as well as `master` tags. Thus, the two first (building) steps can be skipped by downloading and unpacking the `artifact.zip` archive from the "Wheels" workflow of the `vX.Y.Z` tag *into an empty directory*.
 
 -  Generate a tarball with the version to release, the MD5 checksum
    file, PDF doc and HTML doc tarballs
