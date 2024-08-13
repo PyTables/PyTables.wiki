@@ -28,7 +28,7 @@ Merge release branch into `master` and tag the merge commit with the version num
 
 ## Step 4. Make, test and upload!
 
-**Note:** The files generated below are also available as GHA artifacts from the "Wheels" workflow of `releases/**` and `master` branches, as well as `master` tags. Thus, the two first (building) steps can be skipped by downloading and unpacking the `artifact.zip` archive from the "Wheels" workflow of the `vX.Y.Z` tag *into an empty directory*.
+**Note:** The files generated below are also available as GHA artifacts from the "Wheels" workflow of `releases/**` and `master` branches, as well as `master` tags. Thus, the two first (building) steps can be skipped by downloading and unpacking the `cibw-wheels-*.zip` and `dist.zip` archives from the "Wheels" workflow of the `vX.Y.Z` tag *into an empty directory* (then removing the `requirements.txt` file).
 
 -  Generate a tarball with the version to release, the MD5 checksum
    file, PDF doc and HTML doc tarballs
@@ -45,7 +45,7 @@ Merge release branch into `master` and tag the merge commit with the version num
         $ twine check dist/*
         $ twine upload dist/*
 
-    If you unpacked `artifact.zip` from GHA (in the current directory):
+    If you unpacked the archives from GHA (in the current directory):
 
         $ twine check tables-<VERSION>.tar.gz tables-<VERSION>-*.whl
         $ twine upload tables-<VERSION>.tar.gz tables-<VERSION>-*.whl
