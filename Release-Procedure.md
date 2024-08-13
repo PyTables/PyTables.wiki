@@ -56,6 +56,8 @@ Merge release branch into `master` and tag the merge commit with the version num
 
         $ mkdir /tmp/foo
         $ cd /tmp/foo
+        $ python3 -m venv VENV
+        $ . VENV/bin/activate
         $ pip install tables  # check that it installs the new version
         $ python -m tables.tests.test_all
 
