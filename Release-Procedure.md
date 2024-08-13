@@ -52,6 +52,13 @@ Merge release branch into `master` and tag the merge commit with the version num
 
     If you have 2FA activated in PyPI, `twine upload` will request your API token (not your password). If you haven't uploaded to PyPI in a while or you have activated 2FA, you may want to have a look at [Migrating to PyPI.org](https://packaging.python.org/en/latest/guides/migrating-to-pypi-org/) or [Uploading the distribution archives](https://packaging.python.org/en/latest/tutorials/packaging-projects/#uploading-the-distribution-archives) (mind you, 2FA tokens are requested at pypi.org, not test.pypi.org).
 
+-   Test wheel installation from PyPI in a separate virtual environment in a temporary directory:
+
+        $ mkdir /tmp/foo
+        $ cd /tmp/foo
+        $ pip install tables  # check that it installs the new version
+        $ python -m tables.tests.test_all
+
 -   (Optional) submit a PR to conda-forge: https://github.com/conda-forge/pytables-feedstock (although they should be able to notice the new release and update packages themselves)
 
 ## Step 5. Post release
