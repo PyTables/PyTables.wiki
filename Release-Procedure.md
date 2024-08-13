@@ -62,7 +62,8 @@ Merge release branch into `master` and tag the merge commit with the version num
 try to build the HTML manual locally.
     -  Manually copy `doc/html/*` into the `pytables.github.com` repo (keep additional files in the repo, e.g. `rsync -a /path/to/doc/html/ /path/to/pytables.github.com/`), commit with "Update to PyTables v\<VERSION\>" and push the latter
 
--   Create a new release in GitHub from the release tag, make it latest, with title "Release v\<VERSION\>", in the body paste the release notes block for this particular version (including its heading "Changes from X to Y"). You'll need to convert the reST to MarkDown, some hints:
+-   Create a new release in GitHub from the release tag, make it latest, with title "Release v\<VERSION\>", in the body paste the release notes block for this particular version (including its heading "Changes from X to Y"). You'll need to convert the reST to Markdown, some hints:
+    - Reformat headings to use `#`, `##`…
     - Unwrap split lines.
     - Replace `:PR:.\([0-9]+\).` with `#\1`
     - Replace `:issue:.\([0-9]+\).` with `#\1`
